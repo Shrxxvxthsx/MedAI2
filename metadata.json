@@ -1,0 +1,7 @@
+{
+  "name": "AI Hospital Management System",
+  "description": "AI-driven hospital appointment and emergency management system with real-time queueing and automated doctor assignment.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
